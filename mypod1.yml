@@ -1,10 +1,10 @@
 apiVersion: v1
 kind: Pod
 metadata:
- name: hello-pod
+ name: hello-2nd-pod
 spec:
  containers:
-   - name: first-container
+   - name: second-container
      image: nginx
      ports:
      - containerPort: 80
