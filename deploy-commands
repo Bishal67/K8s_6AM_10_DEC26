@@ -1,0 +1,15 @@
+#creating deployment
+1.kubectl create -f deploy.yml
+2.kubectl describe deploy myjavaapp-deploy
+3.kubectl get rs
+4.kubectl describe rs
+5.kubectl get deploy
+6.kubectl delete deploy/myjavaapp-deploy
+7.kubectl delete rs/myjavaapp-deploy-685674
+
+#ROLLING UPDATE TO THE Deployment
+#1.kubectl apply -f deploy.yml  --record
+#2.kubectl rollout status deployment /myjavaapp-deploy
+#kubectl get deploy myjavaapp-deploy
+#kubectl rollout history deployment/myjavaapp-deploy
+#kubectl get rs
