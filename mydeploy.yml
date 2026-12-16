@@ -19,3 +19,6 @@ spec:
           image: maha4iac/myjavaapp03april26:2
           ports:
             - containerPort: 8080
+
+
+            
