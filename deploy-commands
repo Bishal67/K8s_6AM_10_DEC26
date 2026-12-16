@@ -13,3 +13,9 @@
 #kubectl get deploy myjavaapp-deploy
 #kubectl rollout history deployment/myjavaapp-deploy
 #kubectl get rs
+
+#kubectl describe deploy myjavaapp-deploy
+#kubectl roollout undo deployment/myjavaapp-deploy --to revision=1
+#kubectl get deploy
+#kubectl rollout status deployment/myjavaapp-deploy
+#kubectl rollout history deployment/myjavaapp-deploy
