@@ -14,6 +14,8 @@ spec:
       labels:
         app: myjavaapp
     spec:
+      imagePullSecrets:
+        - name: ecr-secret
       containers:
         - name: myjavaapp-container
           image: 651147869417.dkr.ecr.ap-southeast-2.amazonaws.com/myjavaapp:1
