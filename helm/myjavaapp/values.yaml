@@ -4,7 +4,7 @@
 replicaCount: 2
 
 image:
-  repository: maha4iac/myonlinebooking
+  repository: bishaldockerhub/myspringlogin21dec26
   tag: "1"
   pullPolicy: IfNotPresent
 
