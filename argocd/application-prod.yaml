@@ -12,7 +12,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/maha4dsvc/myK8s_8am_13oct26.git
+    repoURL: https://gitcom/hub.Bishal67/K8s_6AM_10_DEC26.git
     targetRevision: main
     path: helm/myjavaapp
     helm:
