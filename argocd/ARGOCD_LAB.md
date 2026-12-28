@@ -184,9 +184,9 @@ Prod pulls the private ECR image, so the pull secret must exist first (ECR passw
 ```bash
 kubectl create namespace production
 kubectl create secret docker-registry ecr-secret -n production \
-  --docker-server=992558785875.dkr.ecr.us-east-2.amazonaws.com \
+  --docker-server=651147869417.dkr.ecr.us-east-2.amazonaws.com \
   --docker-username=AWS \
-  --docker-password=$(aws ecr get-login-password --region us-east-2)
+  --docker-password=$(aws ecr get-login-password --region ap-southeast-2)
 ```
 
 If `booking-prod` is still a Helm release, `helm uninstall booking-prod -n production` first. Then:
